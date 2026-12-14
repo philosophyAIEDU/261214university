@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>필로소피 입시 & 영어 세특 AI 상담소</title>
+  <meta name="description" content="입시 용어를 몰라도 괜찮습니다. 우리 아이 학년과 꿈에 맞춘 대입 길잡이와 영어 탐구 활동 설계를 쉽게 안내해 드립니다." />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">✦</span>
+      <div>
+        <h1>필로소피 입시 & 영어 세특 AI 상담소</h1>
+        <p>복잡한 대입, 가장 쉬운 말로 길을 비춰 드립니다</p>
+      </div>
+    </div>
+    <button id="reset" class="ghost" type="button">새 상담</button>
+  </header>
+
+  <main id="log" class="log" aria-live="polite">
+    <article class="msg bot intro">
+      <p>안녕하세요! 복잡하고 어려운 대입, 어디서부터 시작해야 할지 막막하시죠?</p>
+      <p>학생의 <strong>현재 학년 / 대략적인 성적 / 희망하는 진로(꿈)</strong>를 편하게 말씀해 주세요.
+        입시 용어를 전혀 모르셔도 괜찮습니다. 우리 아이에게 맞는 대입 길잡이와 영어 탐구 활동 전략을 알기 쉽게 풀어 드리겠습니다.</p>
+      <div class="chips" id="chips">
+        <button type="button">고1, 내신 3등급, 컴퓨터공학과 가고 싶어요</button>
+        <button type="button">수시랑 정시가 뭔지부터 모르겠어요</button>
+        <button type="button">예비 고1인데 겨울방학에 뭘 준비해야 하나요?</button>
+        <button type="button">고2, 의대 지망인데 세특에 뭘 해야 할지 막막해요</button>
+      </div>
+    </article>
+  </main>
+
+  <form id="form" class="composer">
+    <textarea id="input" rows="1" maxlength="4000" placeholder="예) 고2, 모의고사 3등급, 경영학과 관심" aria-label="상담 내용 입력"></textarea>
+    <button id="send" type="submit">보내기</button>
+  </form>
+  <p class="notice">AI가 드리는 일반적인 안내입니다. 정확한 전형 일정·기준은 각 대학 모집요강과 '대입정보포털 어디가'에서 꼭 확인해 주세요. 이름·학교·연락처 등 개인정보는 입력하지 마세요.</p>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked@15/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

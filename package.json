@@ -1,0 +1,13 @@
+{
+  "name": "philosophy-admissions-counselor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-prompt.mjs",
+    "dev": "npm run build && node scripts/dev-server.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0"
+  },
+  "engines": { "node": ">=20" }
+}
